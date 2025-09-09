@@ -19,7 +19,7 @@ Il peut être utilisé pour détecter des fichiers modifiés ou corrompus.
 
 ---
 
-## ⚙ Installation
+##  Installation
 Clone ce dépôt puis place-toi dans le dossier du projet :
 ```bash
 git clone https://github.com/<ton-user>/<ton-repo>.git
